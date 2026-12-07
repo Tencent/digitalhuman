@@ -1,0 +1,23 @@
+name,date,rank,score,success,failure,arena_rank,arena_score,source
+Gemini2.5-Pro-Preview,2025-06-05,1,82.4,55,4,1,1476,official_github
+GPT-4o,2025-03-26,2,79.9,51,4,3,1417,official_github
+GPT-4.1,2025-04-14,3,68.2,35,13,9,1377,official_github
+Gemini2.5-Flash-Think,2025-05-20,4,66.1,39,14,3,1420,official_github
+o3,2025-04-16,5,62.7,32,14,3,1420,official_github
+GPT-4.5-Preview,2025-02-27,6,62.7,23,15,6,1406,official_github
+Claude4.0-Think,2025-05-14,7,61.8,22,17,22,1339,official_github
+Claude3.7-Think,2025-02-24,8,61.3,23,19,33,1307,official_github
+Doubao-1.5-Pro-Think,2025-04-28,9,61.2,29,20,-,-,official_github
+Hunyuan-TurboS,2025-04-16,10,58.9,23,21,9,1366,official_github
+Claude3.7,2025-02-24,11,54.8,19,24,37,1300,official_github
+DeepSeek-V3-0324,2025-03-24,12,54.4,19,23,9,1377,official_github
+Claude4.0,2025-05-23,13,53.8,16,64,-,-,official_github
+DeepSeek-R1,2025-01-21,14,53.7,31,28,11,1366,official_github
+Qwen3-235B-A22B,2025-04-29,15,53.7,20,22,13,1356,official_github
+QwQ-32B,2025-03-06,16,44.3,18,40,25,1324,official_github
+o4-mini,2025-04-16,17,35.9,10,48,11,1357,official_github
+Llama3.3-70B,2024-12-06,18,33.3,7,47,65,1265,official_github
+o1,2024-12-17,19,29.0,5,51,22,1343,official_github
+Qwen2.5-72B,2024-09-19,20,19.1,4,70,64,1265,official_github
+"GPT-5 (2026-02 rebuttal, benchmark)",2026-02-22,n/a,50.2,14,23,,,local_rebuttal
+"GPT-5 (2026-02 rebuttal, chat)",2026-02-25,n/a,59.3,17,15,,,local_rebuttal

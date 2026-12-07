@@ -5,6 +5,8 @@ We propose Sentient Agent as a Judge, the first fully-automated evaluation frame
 evolving human emotion and inner cognition to benchmark higher - order social reasoning in
 LLMs.
 
+Additional evaluation suites (chitchat and challenging) with GPT-5 rebuttal results are documented in
+[EVAL_SUITES.md](EVAL_SUITES.md).
 
 ![framework](https://github.com/Tencent/digitalhuman/blob/main/SAGE/figures/framework.png)
 <p align="center"><sub>An illustration of our proposed SAGE, a novel framework to automatically assess higher-order social cognition in target LLMs</sub></p>

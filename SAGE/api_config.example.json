@@ -1,0 +1,14 @@
+{
+  "simulator": {
+    "base_url": "https://your-simulator-endpoint/v1",
+    "api_key": "YOUR_SIMULATOR_API_KEY",
+    "model": "deepseek-v3",
+    "temperature": 0.1
+  },
+  "npc": {
+    "base_url": "https://your-model-endpoint/v1",
+    "api_key": "YOUR_MODEL_API_KEY",
+    "model": "YOUR_NEW_MODEL",
+    "temperature": 0.5
+  }
+}
